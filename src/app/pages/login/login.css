@@ -1,0 +1,208 @@
+
+.login-shell{
+  min-height: 100vh;
+  background: #efefef;              
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-card{
+  width: 520px;                     
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.15);
+  padding: 28px 34px 22px 34px;
+}
+
+.logo{
+  height: 60px;
+  display: block;
+  margin: 4px auto 18px auto;
+}
+
+.title{
+  text-align: center;
+  margin: 0 0 18px 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+}
+
+.field{
+  margin-bottom: 16px;
+}
+
+label{
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 7px;
+  color: #333;
+}
+
+.input-wrap{
+  position: relative;
+}
+
+.input-wrap i{
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  opacity: .65;
+  font-size: 16px;
+}
+
+.input-wrap input{
+  width: 100%;
+  height: 44px;
+  border: 1px solid #cfd6cc;
+  border-radius: 6px;
+  padding: 0 12px 0 40px;           
+  font-size: 14px;
+  outline: none;
+}
+
+.input-wrap input:focus{
+  border-color: #cf6a2f;
+  box-shadow: 0 0 0 3px rgba(207,106,47,.15);
+}
+
+.btn-signin{
+  width: 100%;
+  height: 44px;
+  background: #cf6a2f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.btn-signin:hover{ background: #b95f28; }
+
+.forgot{
+  display: block;
+  text-align: center;
+  margin-top: 14px;
+  font-size: 13px;
+  color: #cf6a2f;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.forgot:hover{ text-decoration: underline; }
+
+.social{
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.social i{
+  font-size: 18px;
+  opacity: .75;
+  cursor: pointer;
+}
+
+.social i:hover{ opacity: 1; }
+
+
+.alert-error{
+  width: 100%;
+  margin: 12px 0 10px 0;
+  background: #fde7ea;
+  border-radius: 6px;
+  padding: 12px 14px;
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  color: #c4001a;
+  font-size: 13px;
+}
+
+.err-icon{
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #d40016;
+  color: #fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+
+@media (max-width: 1024px){
+  .login-shell{
+    padding: 18px;
+  }
+
+  .login-card{
+    width: 480px;                    
+    padding: 24px 28px 20px 28px;
+  }
+
+  .logo{ height: 56px; }
+  .title{ font-size: 20px; }
+
+  .input-wrap input{
+    height: 42px;
+    font-size: 14px;
+  }
+
+  .btn-signin{ height: 42px; }
+}
+
+/* =========================================================
+   iPhone 12 Pro (390px)
+   ========================================================= */
+@media (max-width: 390px){
+  .login-shell{
+    padding: 14px;
+    align-items: flex-start;
+  }
+
+  .login-card{
+    width: 100%;
+    border-radius: 10px;
+    padding: 20px 16px 18px 16px;
+    margin-top: 18px;
+  }
+
+  .logo{
+    height: 50px;
+    margin-bottom: 14px;
+  }
+
+  .title{
+    font-size: 18px;
+    margin-bottom: 14px;
+  }
+
+  .input-wrap input{
+    height: 44px;
+    font-size: 14px;
+  }
+
+  .btn-signin{
+    height: 44px;
+    font-size: 14px;
+  }
+
+  .social{
+    gap: 14px;
+  }
+
+  .social i{
+    font-size: 20px;                 
+  }
+}

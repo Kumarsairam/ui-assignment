@@ -1,0 +1,39 @@
+<div class="login-shell">
+  <div class="login-card">
+    <img class="logo" src="logo.png" alt="logo" />
+
+    <h2 class="title">Login</h2>
+
+    <div class="field">
+      <label>Username</label>
+      <div class="input-wrap">
+        <i class="bi bi-person"></i>
+        <input type="text" [(ngModel)]="username" placeholder="Enter username" />
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Password</label>
+      <div class="input-wrap">
+        <i class="bi bi-lock"></i>
+        <input type="password" [(ngModel)]="password" placeholder="Enter password" />
+      </div>
+    </div>
+
+    <!-- error (if you use it) -->
+    <div class="alert-error" *ngIf="showForgotError">
+      <span class="err-icon">!</span>
+      <span>Invalid credentials. Please try again.</span>
+    </div>
+
+    <button class="btn-signin" (click)="signIn()">Sign In</button>
+
+    <a class="forgot" href="#" (click)="onForgotPasswordClick($event)">Forgot Password?</a>
+
+    <div class="social">
+      <i class="bi bi-facebook"></i>
+      <i class="bi bi-linkedin"></i>
+      <i class="bi bi-twitter-x"></i>
+    </div>
+  </div>
+</div>
